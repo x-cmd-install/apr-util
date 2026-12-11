@@ -14,11 +14,11 @@ x install apr-util
 
 ## Code insight
 
-Total: **54,808** lines of code across **168** files in the top 5 languages.
+Total: **54,805** lines of code across **168** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 43,290 | 7,406 | 9,228 | 103 |
+| C | 43,287 | 7,406 | 9,227 | 103 |
 | CHeader | 4,065 | 9,571 | 1,411 | 51 |
 | M4 | 2,124 | 398 | 160 | 9 |
 | Xml | 2,037 | 0 | 0 | 2 |
@@ -31,22 +31,22 @@ Total: **54,808** lines of code across **168** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 87 · **Forks**: 70 · **Open issues**: 0 · **Contributors**: 28
+- **Stars**: 87 · **Forks**: 70 · **Open issues**: 0 · **Contributors**: 29
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 1 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 2791
+- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 1 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 2792
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 0 | 0 | 0 | 0 | 7 |
-| last60d | 2026-10-11 | 0 | 0 | 0 | 0 | 0 | 8 |
-| 90d | 2026-09-11 | 0 | 0 | 0 | 0 | 0 | 9 |
-| last180d | 2026-06-13 | 0 | 0 | 0 | 0 | 0 | 28 |
-| 360d | 2025-12-15 | 0 | 0 | 0 | 0 | 0 | 30 |
-| last720d | 2024-12-20 | 0 | 0 | 0 | 0 | 0 | 85 |
+| 30d | 2026-11-11 | 0 | 0 | 0 | 0 | 0 | 8 |
+| last60d | 2026-10-12 | 0 | 0 | 0 | 0 | 0 | 9 |
+| 90d | 2026-09-12 | 0 | 0 | 0 | 0 | 0 | 10 |
+| last180d | 2026-06-14 | 0 | 0 | 0 | 0 | 0 | 29 |
+| 360d | 2025-12-16 | 0 | 0 | 0 | 0 | 0 | 31 |
+| last720d | 2024-12-21 | 0 | 0 | 0 | 0 | 0 | 86 |
 
 ## Improve this data
 
@@ -57,4 +57,4 @@ Install metadata for apr-util lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T15:07:27Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T16:03:11Z._
