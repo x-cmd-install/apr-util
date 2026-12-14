@@ -14,13 +14,13 @@ x install apr-util
 
 ## Code insight
 
-Total: **54,805** lines of code across **168** files in the top 5 languages.
+Total: **54,815** lines of code across **168** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | C | 43,287 | 7,406 | 9,227 | 103 |
 | CHeader | 4,065 | 9,571 | 1,411 | 51 |
-| M4 | 2,124 | 398 | 160 | 9 |
+| M4 | 2,134 | 404 | 161 | 9 |
 | Xml | 2,037 | 0 | 0 | 2 |
 | Makefile | 1,310 | 51 | 433 | 3 |
 
@@ -35,18 +35,18 @@ Total: **54,805** lines of code across **168** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 1 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 2792
+- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 1 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 2793
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 0 | 0 | 0 | 0 | 3 |
-| last60d | 2026-10-14 | 0 | 0 | 0 | 0 | 0 | 9 |
-| 90d | 2026-09-14 | 0 | 0 | 0 | 0 | 0 | 10 |
-| last180d | 2026-06-16 | 0 | 0 | 0 | 0 | 0 | 28 |
-| 360d | 2025-12-18 | 0 | 0 | 0 | 0 | 0 | 31 |
-| last720d | 2024-12-23 | 0 | 0 | 0 | 0 | 0 | 86 |
+| 30d | 2026-11-14 | 0 | 0 | 0 | 0 | 0 | 4 |
+| last60d | 2026-10-15 | 0 | 0 | 0 | 0 | 0 | 10 |
+| 90d | 2026-09-15 | 0 | 0 | 0 | 0 | 0 | 11 |
+| last180d | 2026-06-17 | 0 | 0 | 0 | 0 | 0 | 29 |
+| 360d | 2025-12-19 | 0 | 0 | 0 | 0 | 0 | 32 |
+| last720d | 2024-12-24 | 0 | 0 | 0 | 0 | 0 | 87 |
 
 ## Improve this data
 
@@ -57,4 +57,4 @@ Install metadata for apr-util lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T15:06:52Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T16:11:41Z._
