@@ -14,11 +14,11 @@ x install apr-util
 
 ## Code insight
 
-Total: **54,815** lines of code across **168** files in the top 5 languages.
+Total: **54,937** lines of code across **168** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 43,287 | 7,406 | 9,227 | 103 |
+| C | 43,409 | 7,426 | 9,243 | 103 |
 | CHeader | 4,065 | 9,571 | 1,411 | 51 |
 | M4 | 2,134 | 404 | 161 | 9 |
 | Xml | 2,037 | 0 | 0 | 2 |
@@ -35,18 +35,18 @@ Total: **54,815** lines of code across **168** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 1 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 2793
+- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 1 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 2795
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 0 | 0 | 0 | 0 | 4 |
-| last60d | 2026-10-18 | 0 | 0 | 0 | 0 | 0 | 10 |
-| 90d | 2026-09-18 | 0 | 0 | 0 | 0 | 0 | 11 |
-| last180d | 2026-06-20 | 0 | 0 | 0 | 0 | 0 | 29 |
-| 360d | 2025-12-22 | 0 | 0 | 0 | 0 | 0 | 32 |
-| last720d | 2024-12-27 | 0 | 0 | 0 | 0 | 0 | 87 |
+| 30d | 2026-11-18 | 0 | 0 | 0 | 0 | 0 | 6 |
+| last60d | 2026-10-19 | 0 | 0 | 0 | 0 | 0 | 12 |
+| 90d | 2026-09-19 | 0 | 0 | 0 | 0 | 0 | 13 |
+| last180d | 2026-06-21 | 0 | 0 | 0 | 0 | 0 | 31 |
+| 360d | 2025-12-23 | 0 | 0 | 0 | 0 | 0 | 34 |
+| last720d | 2024-12-28 | 0 | 0 | 0 | 0 | 0 | 89 |
 
 ## Improve this data
 
@@ -57,4 +57,4 @@ Install metadata for apr-util lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T08:37:18Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T06:06:12Z._
