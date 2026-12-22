@@ -35,18 +35,37 @@ Total: **54,987** lines of code across **168** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 1 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 2797
+- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 1 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 2798
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 0 | 0 | 0 | 0 | 8 |
-| last60d | 2026-10-22 | 0 | 0 | 0 | 0 | 0 | 14 |
-| 90d | 2026-09-22 | 0 | 0 | 0 | 0 | 0 | 15 |
-| last180d | 2026-06-24 | 0 | 0 | 0 | 0 | 0 | 31 |
-| 360d | 2025-12-26 | 0 | 0 | 0 | 0 | 0 | 36 |
-| last720d | 2024-12-31 | 0 | 0 | 0 | 0 | 0 | 91 |
+| 30d | 2026-11-22 | 0 | 0 | 0 | 0 | 0 | 9 |
+| last60d | 2026-10-23 | 0 | 0 | 0 | 0 | 0 | 15 |
+| 90d | 2026-09-23 | 0 | 0 | 0 | 0 | 0 | 16 |
+| last180d | 2026-06-25 | 0 | 0 | 0 | 0 | 0 | 32 |
+| 360d | 2025-12-27 | 0 | 0 | 0 | 0 | 0 | 37 |
+| last720d | 2025-01-01 | 0 | 0 | 0 | 0 | 0 | 92 |
+
+## Distribution status
+
+Reported by **343** distros on [repology.org](https://repology.org/project/apr-util). **62** are ✅ on the latest upstream release, **226** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `1.6.6` | ✅ latest |
+| Debian 14 | `1.6.6` | ✅ latest |
+| Debian 13 | `1.6.3` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.6.3` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `1.6.3` | ⚠️ outdated |
+| Arch | `1.6.6` | ✅ latest |
+| Homebrew | `1.6.6` | ✅ latest |
+| Fedora rawhide | `1.6.5` | ⚠️ outdated |
+| Nix unstable | `1.6.5` | ⚠️ outdated |
+| Void | `1.6.6` | ✅ latest |
+| Alpine edge | `1.6.5` | ⚠️ outdated |
+| openSUSE Tumbleweed | `1.6.5` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -57,4 +76,4 @@ Install metadata for apr-util lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:22:05Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:26:38Z._
