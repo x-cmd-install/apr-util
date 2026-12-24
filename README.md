@@ -14,12 +14,12 @@ x install apr-util
 
 ## Code insight
 
-Total: **54,987** lines of code across **168** files in the top 5 languages.
+Total: **55,216** lines of code across **168** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 43,409 | 7,426 | 9,243 | 103 |
-| CHeader | 4,065 | 9,571 | 1,411 | 51 |
+| C | 43,616 | 7,441 | 9,270 | 103 |
+| CHeader | 4,066 | 9,574 | 1,411 | 51 |
 | M4 | 2,134 | 404 | 161 | 9 |
 | Xml | 2,037 | 0 | 0 | 2 |
 | Makefile | 1,310 | 51 | 433 | 3 |
@@ -35,18 +35,18 @@ Total: **54,987** lines of code across **168** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 1 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 2798
+- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 1 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 2805
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 0 | 0 | 0 | 0 | 9 |
-| last60d | 2026-10-24 | 0 | 0 | 0 | 0 | 0 | 15 |
-| 90d | 2026-09-24 | 0 | 0 | 0 | 0 | 0 | 16 |
-| last180d | 2026-06-26 | 0 | 0 | 0 | 0 | 0 | 32 |
-| 360d | 2025-12-28 | 0 | 0 | 0 | 0 | 0 | 37 |
-| last720d | 2025-01-02 | 0 | 0 | 0 | 0 | 0 | 91 |
+| 30d | 2026-11-24 | 0 | 0 | 0 | 0 | 0 | 16 |
+| last60d | 2026-10-25 | 0 | 0 | 0 | 0 | 0 | 22 |
+| 90d | 2026-09-25 | 0 | 0 | 0 | 0 | 0 | 23 |
+| last180d | 2026-06-27 | 0 | 0 | 0 | 0 | 0 | 39 |
+| 360d | 2025-12-29 | 0 | 0 | 0 | 0 | 0 | 44 |
+| last720d | 2025-01-03 | 0 | 0 | 0 | 0 | 0 | 98 |
 
 ## Improve this data
 
@@ -57,4 +57,4 @@ Install metadata for apr-util lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T07:03:06Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:39:11Z._
